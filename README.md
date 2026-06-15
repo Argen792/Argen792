@@ -1,16 +1,17 @@
 ## Hi there 👋
 
-<!--
-**Argen792/Argen792** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an IT master's student based in Kuala Lumpur, originally from Kyrgyzstan —currently exploring the intersection of **AI, automation, and quality**.
 
-Here are some ideas to get you started:
+## What I'm into
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🤖 Experimenting with AI tools (Gemini, Claude, ChatGPT) for content, automation, and testing
+- 🧪 Practicing QA— manual testing, test case design, exploratory testing, and bug documentation
+- ⚙️ Building small automations with n8n and Python
+- 🌍 Learning Bahasa Malaysia and building tools to help with that along the way
+- ⚽ Big football fan— previously worked on grassroots football development projects back home
+
+## A bit about me
+
+I care a lot about people, communication, and making things work well— whether that's a process, a product, or a conversation. I enjoy digging into how things behave, finding what's broken, and figuring out how to make it better.
+
+Always happy to connect and talk about AI, automation, or QA!
